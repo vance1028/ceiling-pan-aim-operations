@@ -1,0 +1,217 @@
+{
+  "parameters": {
+    "rail": {
+      "left": 0,
+      "right": 45,
+      "shared": [
+        16,
+        24
+      ],
+      "cars": {
+        "C1": [
+          9,
+          15
+        ],
+        "C2": [
+          26,
+          29
+        ]
+      }
+    },
+    "assets": {
+      "ductA": {
+        "from": 10,
+        "to": 22
+      },
+      "ductB": {
+        "from": 21,
+        "to": 35
+      }
+    },
+    "window": {
+      "open": 16,
+      "close": 41,
+      "centralTravel": 16,
+      "eastTrial": 17
+    },
+    "prior": {
+      "zone": "eastOuter",
+      "guaranteed": true,
+      "optionalReach": "shared"
+    },
+    "requests": {
+      "central": {
+        "cutoff": 41,
+        "area": [
+          18,
+          22
+        ]
+      },
+      "east": {
+        "prefer": 32,
+        "latest": 47,
+        "independent": [
+          28,
+          34
+        ]
+      }
+    },
+    "railControl": {
+      "brakeM": 2,
+      "retreatM": 5,
+      "dwellAtMiddle": 2
+    }
+  },
+  "devices": [
+    [
+      "rail-old",
+      "line",
+      5
+    ],
+    [
+      "rail-new",
+      "binary",
+      10
+    ],
+    [
+      "floor",
+      "udp",
+      7
+    ],
+    [
+      "inspector",
+      "binary",
+      9
+    ]
+  ],
+  "events": [
+    [
+      2,
+      "rail-old",
+      "pose",
+      {
+        "camera": "C1",
+        "boot": 5,
+        "rail": "lower",
+        "position": [
+          9,
+          15
+        ],
+        "angle": 10,
+        "seenMarker": "west"
+      }
+    ],
+    [
+      5,
+      "rail-new",
+      "pose",
+      {
+        "camera": "C2",
+        "boot": 10,
+        "rail": "lower",
+        "position": [
+          26,
+          29
+        ],
+        "angle": 22,
+        "seenMarker": "east"
+      }
+    ],
+    [
+      8,
+      "floor",
+      "mask",
+      {
+        "corridor": "lower",
+        "region": [
+          18,
+          22
+        ],
+        "status": "covered",
+        "from": 0,
+        "to": 16
+      }
+    ],
+    [
+      11,
+      "inspector",
+      "reserve",
+      {
+        "operator": "E",
+        "zone": "eastOuter",
+        "begin": 9,
+        "end": 40,
+        "phase": "held"
+      }
+    ],
+    [
+      16,
+      "floor",
+      "mask",
+      {
+        "corridor": "lower",
+        "region": [
+          18,
+          22
+        ],
+        "status": "visible",
+        "from": 16,
+        "to": 41
+      }
+    ],
+    [
+      20,
+      "rail-new",
+      "cover",
+      {
+        "asset": "ductB",
+        "camera": "C2",
+        "position": [
+          26,
+          29
+        ],
+        "angle": 22,
+        "range": [
+          28,
+          34
+        ],
+        "blind": [
+          31,
+          32
+        ],
+        "image": "AAUHCQ=="
+      }
+    ],
+    [
+      24,
+      "floor",
+      "mask",
+      {
+        "corridor": "lower",
+        "region": [
+          29,
+          31
+        ],
+        "status": "visible",
+        "from": 24,
+        "to": 48
+      }
+    ],
+    [
+      28,
+      "rail-old",
+      "pose",
+      {
+        "camera": "C1",
+        "boot": 5,
+        "rail": "lower",
+        "position": [
+          16,
+          16
+        ],
+        "angle": 14,
+        "seenMarker": "midwest"
+      }
+    ]
+  ]
+}
