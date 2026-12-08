@@ -2,11 +2,17 @@
   "name": "ceiling-pan-aim-operations",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
+  "main": "src/index.mjs",
   "engines": {
     "node": "22.14.0"
   },
   "scripts": {
+    "start": "node tools/console.mjs serve",
     "test": "node --test",
-    "bench": "node tools/bench.mjs"
+    "bench": "node tools/bench.mjs",
+    "console": "node tools/console.mjs serve",
+    "console:attach": "node tools/console.mjs serve --addresses",
+    "demo": "node tools/demo.mjs"
   }
 }

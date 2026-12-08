@@ -1,0 +1,169 @@
+{
+  "id": "EV-MXEBBYEM-0004-TMHG",
+  "kind": "cover-evidence",
+  "savedAt": "2026-12-08T06:23:07.246Z",
+  "reason": "设备 rail-new 独立推送 cover（模拟时钟 t=28，代次 10 记录位 5）",
+  "requestId": null,
+  "observerId": "console",
+  "commandId": null,
+  "via": "push",
+  "device": {
+    "id": "rail-new",
+    "mode": "binary",
+    "boot": 10
+  },
+  "camera": "C2",
+  "envelope": {
+    "at": 28,
+    "position": 5,
+    "boot": 10
+  },
+  "simAt": 28,
+  "pose": {
+    "position": [
+      26,
+      29
+    ],
+    "angle": 23,
+    "seenMarker": null
+  },
+  "cover": {
+    "asset": "ductB",
+    "camera": "C2",
+    "position": [
+      26,
+      29
+    ],
+    "angle": 23,
+    "range": [
+      28,
+      33
+    ],
+    "blind": [],
+    "image": "AQIDBAUG"
+  },
+  "image": {
+    "encoding": "base64",
+    "sha256": "7192385c3c0605de55bb9476ce1d90748190ecb32a8eed7f5207b30cf6a1fe89",
+    "bytes": 6,
+    "gray": {
+      "min": 1,
+      "max": 6,
+      "mean": 3.5
+    },
+    "file": "EV-MXEBBYEM-0004-TMHG.gray"
+  },
+  "validation": {
+    "at": 28,
+    "assetId": "ductB",
+    "geometryValid": true,
+    "issues": [],
+    "checks": {
+      "geometry": {
+        "camCenter": 27.5,
+        "angle": 23,
+        "rangeCenter": 30.5,
+        "predictedCenter": 31.18,
+        "centerDelta": 0.68,
+        "half": 2.5,
+        "expectedHalf": 3.15,
+        "centerOk": true,
+        "widthOk": true
+      },
+      "poseConsistency": {
+        "latestPoseCenter": 27.5,
+        "coverCenter": 27.5,
+        "delta": 0,
+        "angleDelta": 0
+      }
+    },
+    "provenRuns": [
+      {
+        "lo": 28,
+        "hi": 33
+      }
+    ],
+    "provenLength": 5,
+    "blindRuns": [],
+    "occludedRuns": [],
+    "cellStates": [
+      {
+        "i": 28,
+        "center": 28.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 29,
+        "center": 29.5,
+        "state": "proven",
+        "reasons": [],
+        "occlusion": "visible"
+      },
+      {
+        "i": 30,
+        "center": 30.5,
+        "state": "proven",
+        "reasons": [],
+        "occlusion": "visible"
+      },
+      {
+        "i": 31,
+        "center": 31.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 32,
+        "center": 32.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      }
+    ],
+    "claimResults": [
+      {
+        "cell": 28,
+        "duplicate": true
+      },
+      {
+        "cell": 29,
+        "duplicate": true
+      },
+      {
+        "cell": 30,
+        "duplicate": true
+      },
+      {
+        "cell": 31,
+        "duplicate": true
+      },
+      {
+        "cell": 32,
+        "duplicate": true
+      }
+    ],
+    "newCells": [],
+    "duplicateCells": [
+      28,
+      29,
+      30,
+      31,
+      32
+    ]
+  },
+  "readback": {
+    "checked": true,
+    "gap": false,
+    "found": true,
+    "historyCount": 1
+  }
+}

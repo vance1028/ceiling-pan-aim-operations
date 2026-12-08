@@ -1,0 +1,21 @@
+{"seq":1,"wall":"2026-12-08T06:23:06.675Z","type":"evidence-saved","id":"EV-MXEBBXYM-0001-S4RZ","camera":"C2","reason":"设备 rail-new 独立推送 cover（模拟时钟 t=20，代次 10 记录位 2）"}
+{"seq":2,"wall":"2026-12-08T06:23:06.689Z","type":"evidence-saved","id":"EV-MXEBBXYM-0001-S4RZ","camera":"C2","reason":"设备 rail-new 独立推送 cover（模拟时钟 t=20，代次 10 记录位 2）"}
+{"seq":3,"wall":"2026-12-08T06:23:06.698Z","type":"evidence-saved","id":"EV-MXEBBXYM-0001-S4RZ","camera":"C2","reason":"设备 rail-new 独立推送 cover（模拟时钟 t=20，代次 10 记录位 2）"}
+{"seq":4,"wall":"2026-12-08T06:23:06.836Z","type":"evidence-saved","id":"EV-MXEBBY2V-0002-BBNV","camera":"C2","reason":"东端窗口独立复检：变角补拍原 blind[31,32] 支架底面"}
+{"seq":5,"wall":"2026-12-08T06:23:06.868Z","type":"evidence-saved","id":"EV-MXEBBY2V-0002-BBNV","camera":"C2","reason":"东端窗口独立复检：变角补拍原 blind[31,32] 支架底面"}
+{"seq":6,"wall":"2026-12-08T06:23:06.879Z","type":"evidence-saved","id":"EV-MXEBBY2V-0002-BBNV","camera":"C2","reason":"东端窗口独立复检：变角补拍原 blind[31,32] 支架底面"}
+{"seq":7,"wall":"2026-12-08T06:23:07.012Z","type":"evidence-saved","id":"EV-MXEBBY7U-0003-P6V7","camera":"C1","reason":"方案B先行：C1 在独立西端 [10,16] 交局部"}
+{"seq":8,"wall":"2026-12-08T06:23:07.026Z","type":"evidence-saved","id":"EV-MXEBBY7U-0003-P6V7","camera":"C1","reason":"方案B先行：C1 在独立西端 [10,16] 交局部"}
+{"seq":9,"wall":"2026-12-08T06:23:07.035Z","type":"evidence-saved","id":"EV-MXEBBY7U-0003-P6V7","camera":"C1","reason":"方案B先行：C1 在独立西端 [10,16] 交局部"}
+{"seq":10,"wall":"2026-12-08T06:23:07.051Z","type":"delivery-accepted","orderId":"WO-WEST-01","deliveryId":"DL-MXEBBY97-2-YX4","intervals":[{"lo":10,"hi":16}]}
+{"seq":11,"wall":"2026-12-08T06:23:07.090Z","type":"move-rejected","camera":"C1","code":"lift-interference","reasons":["吊装 LIFT-1（吊装构件临时在轨旁经过）包络 [18,26] 与扫过路径 [10,23] 实际相交于 [18,23]"],"at":28}
+{"seq":12,"wall":"2026-12-08T06:23:07.253Z","type":"evidence-saved","id":"EV-MXEBBYEM-0004-TMHG","camera":"C2","reason":"设备 rail-new 独立推送 cover（模拟时钟 t=28，代次 10 记录位 5）"}
+{"seq":13,"wall":"2026-12-08T06:23:07.258Z","type":"evidence-saved","id":"EV-MXEBBYEM-0004-TMHG","camera":"C2","reason":"设备 rail-new 独立推送 cover（模拟时钟 t=28，代次 10 记录位 5）"}
+{"seq":14,"wall":"2026-12-08T06:23:07.262Z","type":"evidence-saved","id":"EV-MXEBBYEM-0004-TMHG","camera":"C2","reason":"设备 rail-new 独立推送 cover（模拟时钟 t=28，代次 10 记录位 5）"}
+{"seq":15,"wall":"2026-12-08T06:23:07.336Z","type":"move-sweep","moveId":"MV-MXEBBYF8-3-SR3","status":"marker-boundary","confidence":"endpoint","detail":"老台仅端点标记：起点 16 与终点 20 均有基准柱实到标记（midwest/central），可证明必要段两端到达，但无连续帧"}
+{"seq":16,"wall":"2026-12-08T06:23:07.476Z","type":"evidence-saved","id":"EV-MXEBBYKL-0005-4SUB","camera":"C1","reason":"C1 到达中央柱后对 [18,22] 取像（方案A取证）"}
+{"seq":17,"wall":"2026-12-08T06:23:07.485Z","type":"evidence-saved","id":"EV-MXEBBYKL-0005-4SUB","camera":"C1","reason":"C1 到达中央柱后对 [18,22] 取像（方案A取证）"}
+{"seq":18,"wall":"2026-12-08T06:23:07.490Z","type":"evidence-saved","id":"EV-MXEBBYKL-0005-4SUB","camera":"C1","reason":"C1 到达中央柱后对 [18,22] 取像（方案A取证）"}
+{"seq":19,"wall":"2026-12-08T06:23:07.634Z","type":"evidence-saved","id":"EV-MXEBBYOW-0006-9EIU","camera":"C1","reason":"新线槽 ductA2 上按实际新姿态重新取像并重算范围"}
+{"seq":20,"wall":"2026-12-08T06:23:07.658Z","type":"evidence-saved","id":"EV-MXEBBYOW-0006-9EIU","camera":"C1","reason":"新线槽 ductA2 上按实际新姿态重新取像并重算范围"}
+{"seq":21,"wall":"2026-12-08T06:23:07.668Z","type":"evidence-saved","id":"EV-MXEBBYOW-0006-9EIU","camera":"C1","reason":"新线槽 ductA2 上按实际新姿态重新取像并重算范围"}

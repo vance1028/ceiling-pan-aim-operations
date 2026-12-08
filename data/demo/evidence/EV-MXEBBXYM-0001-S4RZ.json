@@ -1,0 +1,195 @@
+{
+  "id": "EV-MXEBBXYM-0001-S4RZ",
+  "kind": "cover-evidence",
+  "savedAt": "2026-12-08T06:23:06.670Z",
+  "reason": "设备 rail-new 独立推送 cover（模拟时钟 t=20，代次 10 记录位 2）",
+  "requestId": null,
+  "observerId": "console",
+  "commandId": null,
+  "via": "push",
+  "device": {
+    "id": "rail-new",
+    "mode": "binary",
+    "boot": 10
+  },
+  "camera": "C2",
+  "envelope": {
+    "at": 20,
+    "position": 2,
+    "boot": 10
+  },
+  "simAt": 20,
+  "pose": {
+    "position": [
+      26,
+      29
+    ],
+    "angle": 22,
+    "seenMarker": null
+  },
+  "cover": {
+    "asset": "ductB",
+    "camera": "C2",
+    "position": [
+      26,
+      29
+    ],
+    "angle": 22,
+    "range": [
+      28,
+      34
+    ],
+    "blind": [
+      31,
+      32
+    ],
+    "image": "AAUHCQ=="
+  },
+  "image": {
+    "encoding": "base64",
+    "sha256": "81039a6f90e2c2ba0de5c48f6ac4d14e88a46aeae38a978cee86336265b12f92",
+    "bytes": 4,
+    "gray": {
+      "min": 0,
+      "max": 9,
+      "mean": 5.25
+    },
+    "file": "EV-MXEBBXYM-0001-S4RZ.gray"
+  },
+  "validation": {
+    "at": 20,
+    "assetId": "ductB",
+    "geometryValid": true,
+    "issues": [],
+    "checks": {
+      "geometry": {
+        "camCenter": 27.5,
+        "angle": 22,
+        "rangeCenter": 31,
+        "predictedCenter": 31.02,
+        "centerDelta": 0.02,
+        "half": 3,
+        "expectedHalf": 3.1,
+        "centerOk": true,
+        "widthOk": true
+      },
+      "poseConsistency": {
+        "latestPoseCenter": 27.5,
+        "coverCenter": 27.5,
+        "delta": 0,
+        "angleDelta": 0
+      }
+    },
+    "provenRuns": [
+      {
+        "lo": 28,
+        "hi": 31
+      },
+      {
+        "lo": 32,
+        "hi": 34
+      }
+    ],
+    "provenLength": 5,
+    "blindRuns": [
+      {
+        "lo": 31,
+        "hi": 32
+      }
+    ],
+    "occludedRuns": [],
+    "cellStates": [
+      {
+        "i": 28,
+        "center": 28.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 29,
+        "center": 29.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 30,
+        "center": 30.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 31,
+        "center": 31.5,
+        "state": "blind-reported",
+        "reasons": [
+          "设备明报 blind（支架底面/遮挡缺像）",
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 32,
+        "center": 32.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 33,
+        "center": 33.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      }
+    ],
+    "claimResults": [
+      {
+        "cell": 28,
+        "duplicate": false
+      },
+      {
+        "cell": 29,
+        "duplicate": false
+      },
+      {
+        "cell": 30,
+        "duplicate": false
+      },
+      {
+        "cell": 32,
+        "duplicate": false
+      },
+      {
+        "cell": 33,
+        "duplicate": false
+      }
+    ],
+    "newCells": [
+      28,
+      29,
+      30,
+      32,
+      33
+    ],
+    "duplicateCells": []
+  },
+  "readback": {
+    "checked": true,
+    "gap": false,
+    "found": true,
+    "historyCount": 1
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "EV-MXEBBYKL-0005-4SUB",
+  "kind": "cover-evidence",
+  "savedAt": "2026-12-08T06:23:07.461Z",
+  "reason": "C1 到达中央柱后对 [18,22] 取像（方案A取证）",
+  "requestId": "central",
+  "observerId": "maintenance-desk",
+  "commandId": "capture-mxebbyh7-22-8r6n",
+  "via": "capture",
+  "device": {
+    "id": "rail-old",
+    "mode": "line",
+    "boot": 5
+  },
+  "camera": "C1",
+  "envelope": {
+    "at": 37,
+    "position": 6,
+    "boot": 5
+  },
+  "simAt": 37,
+  "pose": {
+    "position": [
+      17,
+      23
+    ],
+    "angle": 12,
+    "seenMarker": null
+  },
+  "cover": {
+    "asset": "ductA",
+    "camera": "C1",
+    "position": [
+      17,
+      23
+    ],
+    "angle": 12,
+    "range": [
+      18,
+      22
+    ],
+    "blind": [],
+    "image": "AQMFBwkLDQ8="
+  },
+  "image": {
+    "encoding": "base64",
+    "sha256": "1e721292812bebc86e658204b7855cfa87a40706629ef4efad54f708ccb43608",
+    "bytes": 8,
+    "gray": {
+      "min": 1,
+      "max": 15,
+      "mean": 8
+    },
+    "file": "EV-MXEBBYKL-0005-4SUB.gray"
+  },
+  "validation": {
+    "at": 37,
+    "assetId": "ductA",
+    "geometryValid": true,
+    "issues": [],
+    "checks": {
+      "geometry": {
+        "camCenter": 20,
+        "angle": 12,
+        "rangeCenter": 20,
+        "predictedCenter": 21.92,
+        "centerDelta": 1.92,
+        "half": 2,
+        "expectedHalf": 2.6,
+        "centerOk": true,
+        "widthOk": true
+      },
+      "poseConsistency": {
+        "latestPoseCenter": 20,
+        "coverCenter": 20,
+        "delta": 0,
+        "angleDelta": 4
+      }
+    },
+    "provenRuns": [
+      {
+        "lo": 18,
+        "hi": 22
+      }
+    ],
+    "provenLength": 4,
+    "blindRuns": [],
+    "occludedRuns": [],
+    "cellStates": [
+      {
+        "i": 18,
+        "center": 18.5,
+        "state": "proven",
+        "reasons": [],
+        "occlusion": "visible"
+      },
+      {
+        "i": 19,
+        "center": 19.5,
+        "state": "proven",
+        "reasons": [],
+        "occlusion": "visible"
+      },
+      {
+        "i": 20,
+        "center": 20.5,
+        "state": "proven",
+        "reasons": [],
+        "occlusion": "visible"
+      },
+      {
+        "i": 21,
+        "center": 21.5,
+        "state": "proven",
+        "reasons": [],
+        "occlusion": "visible"
+      }
+    ],
+    "claimResults": [
+      {
+        "cell": 18,
+        "duplicate": false
+      },
+      {
+        "cell": 19,
+        "duplicate": false
+      },
+      {
+        "cell": 20,
+        "duplicate": false
+      },
+      {
+        "cell": 21,
+        "duplicate": false
+      }
+    ],
+    "newCells": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "duplicateCells": []
+  },
+  "readback": {
+    "checked": true,
+    "gap": false,
+    "found": true,
+    "historyCount": 1
+  }
+}

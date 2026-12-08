@@ -1,0 +1,261 @@
+{
+  "id": "EV-MXEBBYOW-0006-9EIU",
+  "kind": "cover-evidence",
+  "savedAt": "2026-12-08T06:23:07.616Z",
+  "reason": "新线槽 ductA2 上按实际新姿态重新取像并重算范围",
+  "requestId": "central",
+  "observerId": "console",
+  "commandId": "capture-mxebbyli-28-t9j7",
+  "via": "capture",
+  "device": {
+    "id": "rail-old",
+    "mode": "line",
+    "boot": 6
+  },
+  "camera": "C1",
+  "envelope": {
+    "at": 44,
+    "position": 3,
+    "boot": 6
+  },
+  "simAt": 44,
+  "pose": {
+    "position": [
+      10,
+      16
+    ],
+    "angle": 12,
+    "seenMarker": null
+  },
+  "cover": {
+    "asset": "ductA2",
+    "camera": "C1",
+    "position": [
+      10,
+      16
+    ],
+    "angle": 12,
+    "range": [
+      11,
+      23
+    ],
+    "blind": [],
+    "image": "AwUHCQsNDxETFQ=="
+  },
+  "image": {
+    "encoding": "base64",
+    "sha256": "bcec87ddf281a0f02fa15451c494d71d7e5cc253300d32e9a60556666e083949",
+    "bytes": 10,
+    "gray": {
+      "min": 3,
+      "max": 21,
+      "mean": 12
+    },
+    "file": "EV-MXEBBYOW-0006-9EIU.gray"
+  },
+  "validation": {
+    "at": 44,
+    "assetId": "ductA2",
+    "geometryValid": true,
+    "issues": [],
+    "checks": {
+      "geometry": {
+        "camCenter": 13,
+        "angle": 12,
+        "rangeCenter": 17,
+        "predictedCenter": 14.92,
+        "centerDelta": 2.08,
+        "half": 6,
+        "expectedHalf": 2.6,
+        "centerOk": true,
+        "widthOk": true
+      },
+      "poseConsistency": {
+        "latestPoseCenter": 13,
+        "coverCenter": 13,
+        "delta": 0,
+        "angleDelta": 0
+      }
+    },
+    "provenRuns": [
+      {
+        "lo": 11,
+        "hi": 23
+      }
+    ],
+    "provenLength": 12,
+    "blindRuns": [],
+    "occludedRuns": [],
+    "cellStates": [
+      {
+        "i": 11,
+        "center": 11.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 12,
+        "center": 12.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 13,
+        "center": 13.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 14,
+        "center": 14.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 15,
+        "center": 15.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 16,
+        "center": 16.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 17,
+        "center": 17.5,
+        "state": "proven",
+        "reasons": [
+          "当时无遮挡记录，按设备取像接受但遮挡未独立佐证"
+        ],
+        "occlusion": "unknown"
+      },
+      {
+        "i": 18,
+        "center": 18.5,
+        "state": "proven",
+        "reasons": [],
+        "occlusion": "visible"
+      },
+      {
+        "i": 19,
+        "center": 19.5,
+        "state": "proven",
+        "reasons": [],
+        "occlusion": "visible"
+      },
+      {
+        "i": 20,
+        "center": 20.5,
+        "state": "proven",
+        "reasons": [],
+        "occlusion": "visible"
+      },
+      {
+        "i": 21,
+        "center": 21.5,
+        "state": "proven",
+        "reasons": [],
+        "occlusion": "visible"
+      },
+      {
+        "i": 22,
+        "center": 22.5,
+        "state": "proven",
+        "reasons": [],
+        "occlusion": "visible"
+      }
+    ],
+    "claimResults": [
+      {
+        "cell": 11,
+        "duplicate": false
+      },
+      {
+        "cell": 12,
+        "duplicate": false
+      },
+      {
+        "cell": 13,
+        "duplicate": false
+      },
+      {
+        "cell": 14,
+        "duplicate": false
+      },
+      {
+        "cell": 15,
+        "duplicate": false
+      },
+      {
+        "cell": 16,
+        "duplicate": false
+      },
+      {
+        "cell": 17,
+        "duplicate": false
+      },
+      {
+        "cell": 18,
+        "duplicate": false
+      },
+      {
+        "cell": 19,
+        "duplicate": false
+      },
+      {
+        "cell": 20,
+        "duplicate": false
+      },
+      {
+        "cell": 21,
+        "duplicate": false
+      },
+      {
+        "cell": 22,
+        "duplicate": false
+      }
+    ],
+    "newCells": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "duplicateCells": []
+  },
+  "readback": {
+    "checked": true,
+    "gap": false,
+    "found": true,
+    "historyCount": 1
+  }
+}
